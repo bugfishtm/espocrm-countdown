@@ -1,0 +1,5 @@
+{
+    "controller": "countdown:controllers/countdown-dashboard",
+    "iconClass": "fas fa-hourglass-half",
+    "color": "#e8a33d"
+}

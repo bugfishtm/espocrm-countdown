@@ -1,0 +1,6 @@
+{
+    "controller": "controllers/record",
+    "iconClass": "fas fa-stopwatch",
+    "color": "#4e9ad1",
+    "kanbanViewMode": false
+}

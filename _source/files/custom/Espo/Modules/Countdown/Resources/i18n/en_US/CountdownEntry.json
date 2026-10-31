@@ -1,0 +1,16 @@
+{
+    "labels": {
+        "Create CountdownEntry": "Add Counter",
+        "Overview": "Overview",
+        "Notes": "Notes"
+    },
+    "fields": {
+        "name": "Name",
+        "dateTarget": "Date and Time",
+        "description": "Description"
+    },
+    "tooltips": {
+        "dateTarget": "The moment this counter runs down to. Entered and shown in your own time zone.",
+        "description": "Optional. A short note shown under the counter on the Countdown page."
+    }
+}

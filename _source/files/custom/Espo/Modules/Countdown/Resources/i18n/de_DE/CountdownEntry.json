@@ -1,0 +1,16 @@
+{
+    "labels": {
+        "Create CountdownEntry": "Zähler anlegen",
+        "Overview": "Übersicht",
+        "Notes": "Notizen"
+    },
+    "fields": {
+        "name": "Bezeichnung",
+        "dateTarget": "Datum und Uhrzeit",
+        "description": "Beschreibung"
+    },
+    "tooltips": {
+        "dateTarget": "Der Zeitpunkt, auf den dieser Zähler herunterzählt. Eingabe und Anzeige in deiner eigenen Zeitzone.",
+        "description": "Optional. Eine kurze Notiz, die auf der Countdown-Seite unter dem Zähler angezeigt wird."
+    }
+}

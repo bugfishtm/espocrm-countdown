@@ -1,0 +1,5 @@
+[
+    {"name": "name", "link": true, "width": 40},
+    {"name": "dateTarget", "width": 22},
+    {"name": "createdAt", "width": 18}
+]

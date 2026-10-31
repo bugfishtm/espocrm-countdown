@@ -1,0 +1,10 @@
+{
+    "scopeNames": {
+        "CountdownDashboard": "Countdown",
+        "CountdownEntry": "Zähler"
+    },
+    "scopeNamesPlural": {
+        "CountdownDashboard": "Countdown",
+        "CountdownEntry": "Zähler"
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "labels": {
+        "Countdown": "Countdown",
+        "Upcoming": "Bevorstehend",
+        "Reached": "Abgelaufen",
+        "Next up": "Als Nächstes",
+        "Day": "Tag",
+        "Days": "Tage",
+        "Hour": "Stunde",
+        "Hours": "Stunden",
+        "Minute": "Minute",
+        "Minutes": "Minuten",
+        "Second": "Sekunde",
+        "Seconds": "Sekunden",
+        "Add Counter": "Zähler anlegen",
+        "All Counters": "Alle Zähler",
+        "Refresh": "Aktualisieren",
+        "Edit": "Bearbeiten",
+        "Remove": "Entfernen",
+        "Removed": "Entfernt",
+        "Remove this counter?": "Diesen Zähler entfernen?",
+        "No counters yet": "Noch keine Zähler",
+        "Add your first counter to watch it run down.": "Lege deinen ersten Zähler an und sieh zu, wie er herunterzählt.",
+        "Every counter has been reached.": "Alle Zähler sind abgelaufen.",
+        "Could not load counters.": "Zähler konnten nicht geladen werden.",
+        "more": "weitere"
+    }
+}

@@ -1,0 +1,8 @@
+[
+    {
+        "rows": [
+            [{"name": "name"}, {"name": "dateTarget"}],
+            [{"name": "description"}, false]
+        ]
+    }
+]

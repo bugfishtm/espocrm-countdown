@@ -1,0 +1,28 @@
+{
+    "labels": {
+        "Countdown": "Countdown",
+        "Upcoming": "Upcoming",
+        "Reached": "Reached",
+        "Next up": "Next up",
+        "Day": "Day",
+        "Days": "Days",
+        "Hour": "Hour",
+        "Hours": "Hours",
+        "Minute": "Minute",
+        "Minutes": "Minutes",
+        "Second": "Second",
+        "Seconds": "Seconds",
+        "Add Counter": "Add Counter",
+        "All Counters": "All Counters",
+        "Refresh": "Refresh",
+        "Edit": "Edit",
+        "Remove": "Remove",
+        "Removed": "Removed",
+        "Remove this counter?": "Remove this counter?",
+        "No counters yet": "No counters yet",
+        "Add your first counter to watch it run down.": "Add your first counter to watch it run down.",
+        "Every counter has been reached.": "Every counter has been reached.",
+        "Could not load counters.": "Could not load counters.",
+        "more": "more"
+    }
+}

@@ -1,0 +1,14 @@
+[
+    {
+        "label": "Overview",
+        "rows": [
+            [{"name": "name"}, {"name": "dateTarget"}]
+        ]
+    },
+    {
+        "label": "Notes",
+        "rows": [
+            [{"name": "description"}, false]
+        ]
+    }
+]
